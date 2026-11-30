@@ -384,5 +384,13 @@ Nota: en la tuerquita marcar para todos los perfiles
   },
   "flow-icons.licenseKey": ""
 }
-
 ```
+
+### Configuración en Spring boot archivo "mvnw.cmd"
+```
+SET JAVA_HOME=C:\software\jdk\jdk8
+
+@REM ==== START VALIDATION ====
+```
+
+
