@@ -114,7 +114,7 @@ Nota: en la tuerquita marcar para todos los perfiles
 // ============================================================================
 {
   // ---------- Ventana ----------
-  "window.zoomLevel": 0,
+  "window.zoomLevel": 1,
   "workbench.startupEditor": "none",
   "extensions.ignoreRecommendations": false,
   "workbench.sideBar.location": "left",
