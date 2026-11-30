@@ -180,7 +180,7 @@ Nota: en la tuerquita marcar para todos los perfiles
   "terminal.integrated.lineHeight": 1.2,
   "terminal.integrated.cursorBlinking": true,
   "terminal.integrated.scrollback": 10000,
-  "terminal.integrated.defaultProfile.windows": "Git Bash",
+  "terminal.integrated.defaultProfile.windows": "Command Prompt",
   // --------- Terminal Fedora Sanbox ---------
   "terminal.integrated.defaultProfile.linux": "bash-host",
   "terminal.integrated.profiles.linux": {
