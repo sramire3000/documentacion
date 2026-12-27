@@ -70,5 +70,12 @@ flatpak install -y flathub io.github.shiftey.Desktop
 ```
 
 
-# Btop
+## Install Btop
 sudo apt update && sudo apt install -y btop
+
+## Install GO
+```
+sudo rm -rf /usr/local/go && sudo tar -C /usr/local -xzf go1.27.5.linux-amd64.tar.gz
+echo 'export PATH=$PATH:/usr/local/go/bin:$HOME/go/bin' >> ~/.bashrc && source ~/.bashrc
+go version
+```
