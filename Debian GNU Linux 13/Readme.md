@@ -106,3 +106,8 @@ nvm install --lts
 nvm install v18.10.0
 
 ```
+
+## Install Postman
+```
+flatpak install -y flathub com.getpostman.Postman
+```
