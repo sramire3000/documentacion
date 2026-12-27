@@ -111,3 +111,11 @@ nvm install v18.10.0
 ```
 flatpak install -y flathub com.getpostman.Postman
 ```
+
+## Install TailScale
+```
+curl -fsSL https://tailscale.com/install.sh | sh
+sudo tailscale up
+sudo tailscale down
+
+```
