@@ -103,6 +103,6 @@ nvm ls-remote --lts
 nvm install --lts
 
 # Install version especifica
-nvm install 22.22.2
+nvm install v18.10.0
 
 ```
