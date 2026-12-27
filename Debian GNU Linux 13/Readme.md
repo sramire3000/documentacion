@@ -84,6 +84,8 @@ go version
 ```
 sudo apt update && sudo apt install -y curl build-essential ca-certificates
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+source "$HOME/.cargo/env"
 rustup update
+rustc --version
 cargo --version
 ```
