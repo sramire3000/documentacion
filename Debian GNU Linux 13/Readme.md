@@ -84,4 +84,6 @@ go version
 ```
 sudo apt update && sudo apt install -y curl build-essential ca-certificates
 curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh
+rustup update
+cargo --version
 ```
