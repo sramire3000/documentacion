@@ -89,3 +89,10 @@ rustup update
 rustc --version
 cargo --version
 ```
+
+## Install NVM (Node Version Manager)
+- [NVM](https://github.com/nvm-sh/nvm#installing-and-updating)
+```
+sudo apt update && sudo apt install -y curl ca-certificates
+curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.42.0/install.sh | bash
+```
