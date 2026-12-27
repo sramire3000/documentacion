@@ -116,6 +116,10 @@ flatpak install -y flathub com.getpostman.Postman
 ```
 curl -fsSL https://tailscale.com/install.sh | sh
 sudo tailscale up
+sudo tailscale up --exit-node=100.77.101.26
+sudo tailscale up --exit-node=
+tailscale status
+
 sudo tailscale down
 
 ```
