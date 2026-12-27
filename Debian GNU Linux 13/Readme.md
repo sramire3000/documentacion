@@ -95,4 +95,14 @@ cargo --version
 ```
 sudo apt update && sudo apt install -y curl ca-certificates
 curl -o- https://raw.githubusercontent.com/nvm-sh/nvm/v0.42.0/install.sh | bash
+
+# Ver versiones disponibles LTS
+nvm ls-remote --lts
+
+# Install ultima version lts
+nvm install --lts
+
+# Install version especifica
+nvm install 22.22.2
+
 ```
