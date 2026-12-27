@@ -1,5 +1,19 @@
 # Debian
-mv /etc/apt/sources.list.d/*.sources /root/apt-backup/ 2>/dev/null || true
+
+### Add usr group root
+```
+/usr/sbin/usermod -aG sudo hector
+```
+
+## Respaldo
+```
+sudo mkdir -p /root/apt-backup
+sudo mv /etc/apt/sources.list /root/apt-backup/ 2>/dev/null || true
+sudo mv /etc/apt/sources.list.d/*.list /root/apt-backup/ 2>/dev/null || true
+sudo mv /etc/apt/sources.list.d/*.sources /root/apt-backup/ 2>/dev/null || true
+```
+
+
 
 ## Habilitar Repositorios
 ```
